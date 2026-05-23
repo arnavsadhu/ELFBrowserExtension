@@ -1,0 +1,14 @@
+node_modules/
+dist/
+release/
+*.zip
+
+.DS_Store
+*.log
+
+.vite/
+.cache/
+
+.env
+.env.local
+.env.*.local
